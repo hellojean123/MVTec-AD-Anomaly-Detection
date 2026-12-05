@@ -1,0 +1,39 @@
+{
+  "data_root": "data/mvtec_ad/bottle",
+  "image_size": 256,
+  "batch_size": 8,
+  "workers": 2,
+  "device": "cuda",
+  "backbone": "resnet18",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "fractions": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "patchcore": {
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "coreset_ratio": 0.01,
+    "num_neighbors": 9
+  },
+  "padim": {
+    "layers": [
+      "layer1",
+      "layer2",
+      "layer3"
+    ],
+    "n_features": 100,
+    "covariance": "oas",
+    "oas_epsilon": 1e-06
+  },
+  "results_root": "results/improvements/oas",
+  "eval_size": 256
+}

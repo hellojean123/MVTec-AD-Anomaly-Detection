@@ -95,6 +95,7 @@ def run(cfg, method, fraction, seed, smoke=False):
             checkpoint.with_suffix('.tmp').replace(checkpoint)
             save_json(root / 'training.json', {'train_seconds': train_seconds})
         model.eval()
+        evaluation_data = Bottle(cfg['data_root'], 'test', cfg.get('eval_size', cfg['image_size']))
         scores, maps, masks, labels, times = [], [], [], [], []
         # Single image latency includes backbone and anomaly scoring, excludes disk IO.
         with torch.no_grad():
@@ -113,7 +114,7 @@ def run(cfg, method, fraction, seed, smoke=False):
                 amap = torch.nn.functional.interpolate(out.anomaly_map, size=(eval_size, eval_size), mode='bilinear', align_corners=False)
                 maps.append(amap.squeeze().cpu().numpy())
                 # Load the original mask directly at the common evaluation size.
-                masks.append(Bottle(cfg['data_root'], 'test', eval_size)[len(masks)][1].numpy())
+                masks.append(evaluation_data[len(masks)][1].numpy())
                 labels.append(int(label.item()))
         maps, masks = np.stack(maps), np.stack(masks)
         metrics = evaluate(np.array(labels), np.array(scores), masks, maps)

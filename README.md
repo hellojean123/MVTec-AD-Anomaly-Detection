@@ -38,3 +38,14 @@ Pixel AUROC 将所有测试图像（包括正常图）的 256×256 像素统一�
 完整 checkpoint 包含 backbone；单独记录 PatchCore 特征库大小。原始数据、checkpoint 和完整 maps.npz 不入 Git，保留于服务器。摘要与 PNG 可入库。
 
 报告由真实完成的 metrics.json 生成；未完成运行不补值。研究协议与方法细节见 docs/。
+
+## 探索性改进
+
+在同一环境、项目根目录执行：
+
+```bash
+CUDA_VISIBLE_DEVICES=4 HF_ENDPOINT=https://hf-mirror.com python scripts/run_improvements.py
+python scripts/analyze_improvements.py
+```
+
+新增24组独立结果位于results/improvements，原基线不变。384输入的热力图统一回256网格评测。新增Pixel AP、8连通区域等权AUPRO@0.30，以及三类缺陷分别与正常测试图的评测。新方法细节和探索性限制见docs/improvement_protocol.md，结果见docs/improvement_report.md。分析脚本需要服务器上的原始maps.npz；新克隆须先复现基线与改进实验。

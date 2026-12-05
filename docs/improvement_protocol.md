@@ -16,3 +16,5 @@
 - PaDiM基础实现：https://github.com/open-edge-platform/anomalib/tree/v2.2.0
 
 不更换backbone，不调整测试集，不用测试标注拟合模型。未来DINOv2等作为独立扩展。
+
+分辨率实验沿用Anomalib原生平滑参数，因此其相对物体尺度的平滑范围也会改变。该变体衡量整个384输入流程，不能把收益全部归因于新增图像细节；可在后续单独控制平滑范围。

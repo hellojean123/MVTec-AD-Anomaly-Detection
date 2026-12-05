@@ -1,0 +1,53 @@
+{
+  "image_auroc": 1.0,
+  "pixel_auroc": 0.978619327023789,
+  "method": "patchcore",
+  "fraction": 0.1,
+  "seed": 1,
+  "n_train": 20,
+  "train_seconds": 0.5334282480180264,
+  "inference_ms": 1.8256309172924023,
+  "checkpoint_bytes": 14336821,
+  "config_hash": "3e5426da8b9d6be53bc38b070ab8c7ac24ba4a5ac9e57f182b0f2481e1914ce5",
+  "gpu": "NVIDIA H200",
+  "visible_devices": "4",
+  "versions": {
+    "torch": "2.9.0+cu128",
+    "torchvision": "0.24.0+cu128",
+    "anomalib": "2.2.0",
+    "timm": "1.0.28",
+    "scikit-learn": "1.9.1"
+  },
+  "memory_bank_shape": [
+    2048,
+    384
+  ],
+  "memory_bank_bytes": 3145728,
+  "variant": "coreset10",
+  "pixel_ap": 0.696123502736199,
+  "aupro_030": 0.924738585031152,
+  "defect_regions": 68,
+  "by_type": {
+    "broken_large": {
+      "image_auroc": 1.0,
+      "pixel_auroc": 0.989447331892179,
+      "pixel_ap": 0.8260616586543588,
+      "aupro_030": 0.9621576368591339,
+      "defect_regions": 20
+    },
+    "broken_small": {
+      "image_auroc": 1.0,
+      "pixel_auroc": 0.9955292861619998,
+      "pixel_ap": 0.7710392511142135,
+      "aupro_030": 0.9625061689335701,
+      "defect_regions": 26
+    },
+    "contamination": {
+      "image_auroc": 1.0,
+      "pixel_auroc": 0.9810348058739116,
+      "pixel_ap": 0.5966942747025167,
+      "aupro_030": 0.9469500427708732,
+      "defect_regions": 22
+    }
+  }
+}

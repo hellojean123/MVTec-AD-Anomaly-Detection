@@ -2,6 +2,7 @@ data/*
 !data/README.md
 *.pt
 *.pth
+*.npz
 *.tar*
 *.zip
 __pycache__/

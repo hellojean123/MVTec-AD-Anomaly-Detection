@@ -16,3 +16,9 @@ def test_pro_perfect_and_tied():
     masks = np.array([[[0, 1], [0, 0]], [[1, 1], [0, 0]]], dtype=bool)
     assert extended_metrics(masks, masks.astype(float))['aupro_030'] == 1
     assert abs(extended_metrics(masks, masks*0.)['aupro_030']-.15) < 1e-12
+
+
+def test_regions_equal_weight_despite_area():
+    masks = np.array([[[1,0,0,0]], [[1,1,1,0]]], dtype=bool)
+    maps = np.array([[[.9,.5,.5,.5]], [[.1,.1,.1,.5]]])
+    assert abs(extended_metrics(masks, maps)['aupro_030']-.5) < 1e-12

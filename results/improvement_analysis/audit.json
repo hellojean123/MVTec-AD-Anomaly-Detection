@@ -1,0 +1,11 @@
+{
+  "new_runs": 24,
+  "baseline_runs": 12,
+  "common_grid": [
+    256,
+    256
+  ],
+  "exact_auroc_recomputed": true,
+  "paired_subsets": true,
+  "fixed_test_set": true
+}

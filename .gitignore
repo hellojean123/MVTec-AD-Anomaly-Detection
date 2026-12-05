@@ -1,0 +1,14 @@
+data/*
+!data/README.md
+*.pt
+*.pth
+*.tar*
+*.zip
+__pycache__/
+.pytest_cache/
+.venv/
+logs/
+results/runs/**/maps.npz
+results/runs/**/checkpoint.pt
+*.key
+.env

@@ -1,0 +1,132 @@
+{
+  "data_license": "CC-BY-NC-SA-4.0",
+  "assets": [
+    {
+      "file": "baseline-padim-seed0.tar.gz",
+      "bytes": 341690767,
+      "sha256": "dd6fafd5f218d7ee5cafab72024407d4a22827c5a5e940ca6f6470bdbe5187d6",
+      "checkpoints": 4
+    },
+    {
+      "file": "baseline-padim-seed1.tar.gz",
+      "bytes": 358732046,
+      "sha256": "c969943843c6eed8ab1d4f661799a30473ecabdd73c7f243e833c823f3f3c1b2",
+      "checkpoints": 4
+    },
+    {
+      "file": "baseline-padim-seed2.tar.gz",
+      "bytes": 357975794,
+      "sha256": "a5ca6eaf9102e5bf1e3eda2ef404e38d31f64ef20dbb85e7f23be2a8a8fd221d",
+      "checkpoints": 4
+    },
+    {
+      "file": "baseline-patchcore-seed0.tar.gz",
+      "bytes": 46294407,
+      "sha256": "fe602127f2eeb6e8f7bd980cda8ff9ab915050cb48c71fa61205ba6d11a9e260",
+      "checkpoints": 4
+    },
+    {
+      "file": "baseline-patchcore-seed1.tar.gz",
+      "bytes": 46292902,
+      "sha256": "635e3483a74b17bbdb81050038ace724bda68ff66afa4bc124a2fb353fca58ab",
+      "checkpoints": 4
+    },
+    {
+      "file": "baseline-patchcore-seed2.tar.gz",
+      "bytes": 46293747,
+      "sha256": "51c103d96785224254ecc0d6a0fe0fe08b72e1d476bbba48a7f707aa8863e45c",
+      "checkpoints": 4
+    },
+    {
+      "file": "coreset10-patchcore-seed0.tar.gz",
+      "bytes": 48043091,
+      "sha256": "cfea14236848d36b8021d56dcd4afc5945166de7ddb933eb2c8ae7a510557078",
+      "checkpoints": 2
+    },
+    {
+      "file": "coreset10-patchcore-seed1.tar.gz",
+      "bytes": 48035408,
+      "sha256": "d5fccc6ece0ecf9886fc30c6e4ea39e966f02ceb062511943dad737639a75af6",
+      "checkpoints": 2
+    },
+    {
+      "file": "coreset10-patchcore-seed2.tar.gz",
+      "bytes": 48047828,
+      "sha256": "6835b6552088405a7d33b0dceb5b8637f4b61321a9a202e3891aeeac00ee0b7c",
+      "checkpoints": 2
+    },
+    {
+      "file": "oas-padim-seed0.tar.gz",
+      "bytes": 162787376,
+      "sha256": "5c3d8a2764850e3cff376b55ed7acd1eda6279c8a477043cee50f9e4b329e831",
+      "checkpoints": 2
+    },
+    {
+      "file": "oas-padim-seed1.tar.gz",
+      "bytes": 173354689,
+      "sha256": "338caf628d8552ade69de0f7c3be0c4a45824ac86ecd9a43e7a9033af7006db3",
+      "checkpoints": 2
+    },
+    {
+      "file": "oas-padim-seed2.tar.gz",
+      "bytes": 172790919,
+      "sha256": "e527e6c6963e3cb96394cc6ac5cde3c3a86dd6a81dc5b23cadcc67c6fd73db76",
+      "checkpoints": 2
+    },
+    {
+      "file": "resolution384-padim-seed0.tar.gz",
+      "bytes": 379534638,
+      "sha256": "87cc66bfad3e395c0bcf3e58235cf6e319d4d4c97768516d5c6289bd66fbfcd7",
+      "checkpoints": 2
+    },
+    {
+      "file": "resolution384-padim-seed1.tar.gz",
+      "bytes": 397297138,
+      "sha256": "7fbd40af20d42253052b50faf31719aaa386eb069a132ae73a5c0914179d26c2",
+      "checkpoints": 2
+    },
+    {
+      "file": "resolution384-padim-seed2.tar.gz",
+      "bytes": 399834299,
+      "sha256": "02509a23f81511f46731c925678eaa6692b6b552eaa27c28a1a719bdd51684b2",
+      "checkpoints": 2
+    },
+    {
+      "file": "resolution384-patchcore-seed0.tar.gz",
+      "bytes": 26907590,
+      "sha256": "a05c4822ad06a56c7c97de6a4a0b6ae906707d0b186ac88f7cfce36cd82f67e4",
+      "checkpoints": 2
+    },
+    {
+      "file": "resolution384-patchcore-seed1.tar.gz",
+      "bytes": 26907833,
+      "sha256": "bc622e9c40aa7f6453fe8622529018f9091a3983e4c825981a597a5f47b1a43f",
+      "checkpoints": 2
+    },
+    {
+      "file": "resolution384-patchcore-seed2.tar.gz",
+      "bytes": 26907996,
+      "sha256": "cf166951f518a8e05447ae8142236f1b044662fa4b0b48fb266b4dff97798490",
+      "checkpoints": 2
+    },
+    {
+      "file": "smoke-padim-seed0.tar.gz",
+      "bytes": 70506495,
+      "sha256": "f36d51e2cdf827838b6d4cd5a14d2985bbe0f9fd88f1572b1d86c0f1474fa6a2",
+      "checkpoints": 1
+    },
+    {
+      "file": "smoke-patchcore-seed0.tar.gz",
+      "bytes": 10474083,
+      "sha256": "454eb5dadead9611572d6cba086970d184831c029b04703a3720fe2da661f2dd",
+      "checkpoints": 1
+    },
+    {
+      "file": "mvtec-ad-bottle-original.tar.xz",
+      "bytes": 155880244,
+      "sha256": "726512129cb3b1f47d4f6cd7c7fc9170db7fc209132249c788fec06029cb5dc3",
+      "checkpoints": 0
+    }
+  ],
+  "checkpoint_count": 50
+}

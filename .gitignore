@@ -13,3 +13,4 @@ results/runs/**/maps.npz
 results/runs/**/checkpoint.pt
 *.key
 .env
+release_assets/

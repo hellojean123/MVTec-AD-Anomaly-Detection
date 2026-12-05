@@ -1,5 +1,7 @@
 # MVTec AD bottle 工业异常检测
 
+**课程交付包：** [下载代码、可视化、PPT讲解说明与提交说明](https://github.com/hellojean123/MVTec-AD-Anomaly-Detection/releases/tag/course-handoff-20261205)。包含9页交接文档、12页PPT提纲与讲解要点、1页提交说明及模型下载步骤。
+
 **数据与全部50个模型已提供GitHub Release下载：** [发布页](https://github.com/hellojean123/MVTec-AD-Anomaly-Detection/releases/tag/bottle-data-models-v1)。还原方式、SHA256校验和许可证见[资产说明](docs/released_assets.md)。
 
 基于 Anomalib 2.2.0 的 PatchCore 与 PaDiM，统一 ResNet18 ImageNet 预训练特征、256×256 输入。只使用 train/good；测试集不用于训练、阈值选择或参数调节。

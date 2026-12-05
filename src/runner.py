@@ -66,6 +66,7 @@ def run(cfg, method, fraction, seed, smoke=False):
         save_json(root / 'subset.json', [str(train.paths[i]) for i in idx])
         save_json(root / 'test_manifest.json', [str(p) for p in test.paths])
         model = make_model(method, cfg).to(device)
+        save_json(root / 'pretrained.json', model.feature_extractor.feature_extractor.pretrained_cfg)
         checkpoint = root / 'checkpoint.pt'
         sync(device)
         start = time.perf_counter()

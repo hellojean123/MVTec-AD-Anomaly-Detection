@@ -1,0 +1,3 @@
+You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+patchcore checkpoint restore PASS
+padim checkpoint restore PASS

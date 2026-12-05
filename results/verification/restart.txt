@@ -1,0 +1,2 @@
+SKIP results/runs/patchcore_f1_s0
+SKIP results/runs/padim_f1_s0

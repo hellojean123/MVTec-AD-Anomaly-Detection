@@ -53,8 +53,9 @@ def run(cfg, method, fraction, seed, smoke=False):
         previous = json.loads((root / 'metrics.json').read_text())
         if previous['config_hash'] != fingerprint:
             raise RuntimeError('Config changed; use a new results directory')
-        print('SKIP', root, flush=True)
-        return
+        if (root / 'checkpoint.pt').exists() and (root / 'maps.npz').exists():
+            print('SKIP', root, flush=True)
+            return
     save_json(root / 'status.json', {'status': 'running'})
     try:
         train = Bottle(cfg['data_root'], 'train', cfg['image_size'])

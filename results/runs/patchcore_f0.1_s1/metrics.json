@@ -1,0 +1,26 @@
+{
+  "image_auroc": 0.9944444444444445,
+  "pixel_auroc": 0.9766342121434246,
+  "method": "patchcore",
+  "fraction": 0.1,
+  "seed": 1,
+  "n_train": 20,
+  "train_seconds": 0.4113438231870532,
+  "inference_ms": 1.7556622961019897,
+  "checkpoint_bytes": 11504437,
+  "config_hash": "95d562baef9101b0214f2fa3979c15726afb86a3d7f850f1cf2468738281d925",
+  "gpu": "NVIDIA H200",
+  "visible_devices": "4",
+  "versions": {
+    "torch": "2.9.0+cu128",
+    "torchvision": "0.24.0+cu128",
+    "anomalib": "2.2.0",
+    "timm": "1.0.28",
+    "scikit-learn": "1.9.1"
+  },
+  "memory_bank_shape": [
+    204,
+    384
+  ],
+  "memory_bank_bytes": 313344
+}

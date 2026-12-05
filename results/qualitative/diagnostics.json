@@ -1,0 +1,41 @@
+{
+  "patchcore": {
+    "peak_outside_gt": [
+      "data/mvtec_ad/bottle/test/contamination/004.png",
+      "data/mvtec_ad/bottle/test/contamination/015.png"
+    ],
+    "ranking_inversions": []
+  },
+  "padim": {
+    "peak_outside_gt": [
+      "data/mvtec_ad/bottle/test/contamination/003.png",
+      "data/mvtec_ad/bottle/test/contamination/014.png"
+    ],
+    "ranking_inversions": [
+      {
+        "anomaly": "data/mvtec_ad/bottle/test/contamination/003.png",
+        "normal": "data/mvtec_ad/bottle/test/good/006.png"
+      },
+      {
+        "anomaly": "data/mvtec_ad/bottle/test/contamination/003.png",
+        "normal": "data/mvtec_ad/bottle/test/good/015.png"
+      },
+      {
+        "anomaly": "data/mvtec_ad/bottle/test/contamination/012.png",
+        "normal": "data/mvtec_ad/bottle/test/good/006.png"
+      },
+      {
+        "anomaly": "data/mvtec_ad/bottle/test/contamination/012.png",
+        "normal": "data/mvtec_ad/bottle/test/good/015.png"
+      },
+      {
+        "anomaly": "data/mvtec_ad/bottle/test/contamination/019.png",
+        "normal": "data/mvtec_ad/bottle/test/good/006.png"
+      },
+      {
+        "anomaly": "data/mvtec_ad/bottle/test/contamination/019.png",
+        "normal": "data/mvtec_ad/bottle/test/good/015.png"
+      }
+    ]
+  }
+}

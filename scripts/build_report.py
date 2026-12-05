@@ -17,6 +17,24 @@ lines = ['# MVTec AD bottle 无监督工业异常检测实验报告', '',
          '|---|---:|---:|---:|---:|---:|---:|---:|']
 for r in rows:
     lines.append(f"|{r['method']}|{r['fraction']}|{r['seed']}|{r['n_train']}|{r['image_auroc']:.6f}|{r['pixel_auroc']:.6f}|{r['train_seconds']:.2f}|{r['inference_ms']:.2f}|")
+lines += ['', '### 基线存储开销与计算', '']
+for r in rows:
+    if r['fraction'] == 1 and r['seed'] == 0:
+        lines.append(f"- {r['method']}：完整checkpoint {r['checkpoint_bytes']/1024**2:.2f} MiB，拟合{r['train_seconds']:.3f}秒，单图推理{r['inference_ms']:.3f}毫秒。")
+        if 'memory_bank_shape' in r:
+            lines.append(f"  特征库形状{r['memory_bank_shape']}，存储{r['memory_bank_bytes']/1024**2:.2f} MiB；最近邻采用精确距离计算。")
+summary_path = Path('results/metrics/summary.json')
+if summary_path.exists():
+    summary = json.loads(summary_path.read_text())
+    lines += ['', '### 三种子均值 ± 样本标准差', '',
+              '|方法|比例|重复数|Image AUROC|Pixel AUROC|', '|---|---:|---:|---:|---:|']
+    for s in summary:
+        imstd, pxstd = s['image_auroc_std'], s['pixel_auroc_std']
+        lines.append(f"|{s['method']}|{s['fraction']}|{s['n_seeds']}|{s['image_auroc_mean']:.6f} ± {imstd or 0:.6f}|{s['pixel_auroc_mean']:.6f} ± {pxstd or 0:.6f}|")
+    full = {s['method']:s for s in summary if s['fraction']==1}
+    if len(full)==2:
+        pc,pd = full['patchcore'],full['padim']
+        lines += ['', f"全样本下，PatchCore与PaDiM平均Image AUROC分别为{pc['image_auroc_mean']:.4f}和{pd['image_auroc_mean']:.4f}；平均Pixel AUROC分别为{pc['pixel_auroc_mean']:.4f}和{pd['pixel_auroc_mean']:.4f}。图像排序与像素定位指标衡量不同方面，不能相互替代。"]
 lines += ['', '均值与样本标准差见[汇总](../results/metrics/summary.json)。', '',
           '## 6. 可视化与困难案例', '',
           '![消融](../results/figures/ablation.png)', '',
@@ -35,4 +53,6 @@ lines += ['', '均值与样本标准差见[汇总](../results/metrics/summary.js
           '## 10. AI辅助编程说明', '',
           'Codex辅助环境排查、工程开发、协议检查及报告整理。模型核心来自Anomalib。结果由真实执行脚本生成，失败与未完成事项保留，不以AI生成数值替代实验。']
 Path('docs').mkdir(exist_ok=True)
+if Path('docs/analysis.md').exists():
+    lines += ['', '## 11. 实测结果与失败案例详细讨论', '', Path('docs/analysis.md').read_text(encoding='utf-8')]
 Path('docs/experiment_report.md').write_text('\n'.join(lines), encoding='utf-8')

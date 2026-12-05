@@ -1,0 +1,417 @@
+[
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/000.png",
+    "label": 1,
+    "score": 20.672204971313477
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/001.png",
+    "label": 1,
+    "score": 24.412696838378906
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/002.png",
+    "label": 1,
+    "score": 20.882949829101562
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/003.png",
+    "label": 1,
+    "score": 24.463953018188477
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/004.png",
+    "label": 1,
+    "score": 25.324613571166992
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/005.png",
+    "label": 1,
+    "score": 21.174760818481445
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/006.png",
+    "label": 1,
+    "score": 25.09678840637207
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/007.png",
+    "label": 1,
+    "score": 20.919633865356445
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/008.png",
+    "label": 1,
+    "score": 23.136436462402344
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/009.png",
+    "label": 1,
+    "score": 20.56717300415039
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/010.png",
+    "label": 1,
+    "score": 20.78694725036621
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/011.png",
+    "label": 1,
+    "score": 18.61643409729004
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/012.png",
+    "label": 1,
+    "score": 22.29390525817871
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/013.png",
+    "label": 1,
+    "score": 20.41039276123047
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/014.png",
+    "label": 1,
+    "score": 22.996572494506836
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/015.png",
+    "label": 1,
+    "score": 22.932851791381836
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/016.png",
+    "label": 1,
+    "score": 20.512086868286133
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/017.png",
+    "label": 1,
+    "score": 20.32549476623535
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/018.png",
+    "label": 1,
+    "score": 22.059358596801758
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_large/019.png",
+    "label": 1,
+    "score": 21.93068504333496
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/000.png",
+    "label": 1,
+    "score": 17.880966186523438
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/001.png",
+    "label": 1,
+    "score": 23.32636833190918
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/002.png",
+    "label": 1,
+    "score": 23.31292724609375
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/003.png",
+    "label": 1,
+    "score": 23.527240753173828
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/004.png",
+    "label": 1,
+    "score": 25.234844207763672
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/005.png",
+    "label": 1,
+    "score": 19.10808753967285
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/006.png",
+    "label": 1,
+    "score": 20.74691390991211
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/007.png",
+    "label": 1,
+    "score": 19.646072387695312
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/008.png",
+    "label": 1,
+    "score": 18.891433715820312
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/009.png",
+    "label": 1,
+    "score": 20.849130630493164
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/010.png",
+    "label": 1,
+    "score": 21.36118507385254
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/011.png",
+    "label": 1,
+    "score": 19.34861946105957
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/012.png",
+    "label": 1,
+    "score": 23.351152420043945
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/013.png",
+    "label": 1,
+    "score": 21.947032928466797
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/014.png",
+    "label": 1,
+    "score": 17.806936264038086
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/015.png",
+    "label": 1,
+    "score": 19.775480270385742
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/016.png",
+    "label": 1,
+    "score": 22.003578186035156
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/017.png",
+    "label": 1,
+    "score": 25.826120376586914
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/018.png",
+    "label": 1,
+    "score": 25.959529876708984
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/019.png",
+    "label": 1,
+    "score": 23.33799171447754
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/020.png",
+    "label": 1,
+    "score": 25.455650329589844
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/broken_small/021.png",
+    "label": 1,
+    "score": 22.82425880432129
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/000.png",
+    "label": 1,
+    "score": 17.600610733032227
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/001.png",
+    "label": 1,
+    "score": 14.008382797241211
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/002.png",
+    "label": 1,
+    "score": 20.57217025756836
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/003.png",
+    "label": 1,
+    "score": 11.165504455566406
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/004.png",
+    "label": 1,
+    "score": 14.598714828491211
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/005.png",
+    "label": 1,
+    "score": 20.686426162719727
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/006.png",
+    "label": 1,
+    "score": 16.99700355529785
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/007.png",
+    "label": 1,
+    "score": 28.614032745361328
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/008.png",
+    "label": 1,
+    "score": 17.911848068237305
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/009.png",
+    "label": 1,
+    "score": 18.841888427734375
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/010.png",
+    "label": 1,
+    "score": 18.842912673950195
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/011.png",
+    "label": 1,
+    "score": 17.201156616210938
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/012.png",
+    "label": 1,
+    "score": 11.506552696228027
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/013.png",
+    "label": 1,
+    "score": 26.24751853942871
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/014.png",
+    "label": 1,
+    "score": 22.398605346679688
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/015.png",
+    "label": 1,
+    "score": 20.02873420715332
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/016.png",
+    "label": 1,
+    "score": 13.880744934082031
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/017.png",
+    "label": 1,
+    "score": 28.628040313720703
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/018.png",
+    "label": 1,
+    "score": 22.92045021057129
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/019.png",
+    "label": 1,
+    "score": 11.427871704101562
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/contamination/020.png",
+    "label": 1,
+    "score": 12.716944694519043
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/000.png",
+    "label": 0,
+    "score": 9.895322799682617
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/001.png",
+    "label": 0,
+    "score": 10.130095481872559
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/002.png",
+    "label": 0,
+    "score": 9.756406784057617
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/003.png",
+    "label": 0,
+    "score": 8.889387130737305
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/004.png",
+    "label": 0,
+    "score": 9.124983787536621
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/005.png",
+    "label": 0,
+    "score": 8.837801933288574
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/006.png",
+    "label": 0,
+    "score": 10.41675090789795
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/007.png",
+    "label": 0,
+    "score": 9.144586563110352
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/008.png",
+    "label": 0,
+    "score": 8.832703590393066
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/009.png",
+    "label": 0,
+    "score": 9.264775276184082
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/010.png",
+    "label": 0,
+    "score": 9.283384323120117
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/011.png",
+    "label": 0,
+    "score": 8.952977180480957
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/012.png",
+    "label": 0,
+    "score": 9.073124885559082
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/013.png",
+    "label": 0,
+    "score": 9.239416122436523
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/014.png",
+    "label": 0,
+    "score": 9.246814727783203
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/015.png",
+    "label": 0,
+    "score": 9.735538482666016
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/016.png",
+    "label": 0,
+    "score": 9.40318775177002
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/017.png",
+    "label": 0,
+    "score": 9.378621101379395
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/018.png",
+    "label": 0,
+    "score": 10.344433784484863
+  },
+  {
+    "path": "data/mvtec_ad/bottle/test/good/019.png",
+    "label": 0,
+    "score": 10.056379318237305
+  }
+]

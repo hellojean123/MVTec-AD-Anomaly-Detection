@@ -16,6 +16,7 @@ CUDA_VISIBLE_DEVICES=4 python -m src.runner --smoke
 CUDA_VISIBLE_DEVICES=4 python scripts/run_baseline.py
 CUDA_VISIBLE_DEVICES=4 python scripts/run_ablation.py
 python scripts/plot_results.py
+python scripts/audit_results.py
 python scripts/build_report.py
 ```
 

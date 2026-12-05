@@ -11,5 +11,6 @@ PY=/ptpool/home/houjianan/miniconda3/envs/mvtec-ad/bin/python
 "$PY" -m src.runner --baseline > logs/baseline.log 2>&1
 "$PY" -m src.runner > logs/ablation.log 2>&1
 "$PY" scripts/plot_results.py > logs/plots.log 2>&1
+"$PY" scripts/audit_results.py > logs/audit.log 2>&1
 "$PY" -m pip freeze > results/environment.txt
 "$PY" scripts/build_report.py > logs/report.log 2>&1

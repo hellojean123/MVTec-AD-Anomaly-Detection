@@ -1,0 +1,7 @@
+{
+  "complete_runs": 24,
+  "exact_auroc_recomputed": true,
+  "paired_subsets": true,
+  "nested_subsets": true,
+  "fixed_test_manifest": true
+}

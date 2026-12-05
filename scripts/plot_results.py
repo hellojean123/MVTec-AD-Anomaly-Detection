@@ -58,11 +58,19 @@ if (pc/'maps.npz').exists() and (pd/'maps.npz').exists():
     # Hardest positive and highest-scoring normal for each method: ranking failures,
     # no test-derived decision threshold and no claim of calibrated FN/FP rates.
     hard = []
-    for data in [a, b]:
+    diagnostics = {}
+    for method, data in [('patchcore', a), ('padim', b)]:
         positives = np.flatnonzero(data['labels']==1)
         normals = np.flatnonzero(data['labels']==0)
         hard.extend([int(positives[np.argmin(data['scores'][positives])]),
                      int(normals[np.argmax(data['scores'][normals])])])
+        outside = [int(i) for i in positives if not data['masks'][i].reshape(-1)[np.argmax(data['maps'][i])]]
+        if outside:
+            hard.append(min(outside, key=lambda i: data['scores'][i]))
+        inversions = [(int(i), int(j)) for i in positives for j in normals if data['scores'][i] <= data['scores'][j]]
+        diagnostics[method] = dict(peak_outside_gt=[paths[i] for i in outside],
+                                  ranking_inversions=[dict(anomaly=paths[i], normal=paths[j]) for i,j in inversions])
+    (root/'qualitative/diagnostics.json').write_text(json.dumps(diagnostics, indent=2))
     (root/'qualitative/selection.json').write_text(json.dumps({'representative': indices, 'hard': hard}, indent=2))
     for name, selected in [('representative', indices), ('hard_cases', sorted(set(hard)))]:
         fig, axes = plt.subplots(len(selected), 6, figsize=(16, 3*len(selected)), squeeze=False)
@@ -74,7 +82,7 @@ if (pc/'maps.npz').exists() and (pd/'maps.npz').exists():
                     axes[row,j].imshow((a if j==4 else b)['maps'][i], cmap='jet', alpha=.45)
                 axes[row,j].axis('off')
             axes[row,0].set_title(Path(paths[i]).parent.name+'/'+Path(paths[i]).name)
-        for ax,title in zip(axes[0],['Image','GT','PatchCore','PaDiM','PC overlay','PD overlay']):
+        for ax,title in zip(axes[0,1:],['GT','PatchCore','PaDiM','PC overlay','PD overlay']):
             ax.set_title(title)
         fig.tight_layout()
         fig.savefig(root/f'qualitative/{name}.png', dpi=150)

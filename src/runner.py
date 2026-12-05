@@ -29,8 +29,12 @@ def make_model(method, cfg):
         return PatchcoreModel(backbone=cfg['backbone'], layers=cfg[method]['layers'],
                               num_neighbors=cfg[method]['num_neighbors'])
     from anomalib.models.image.padim.torch_model import PadimModel
-    return PadimModel(backbone=cfg['backbone'], layers=cfg[method]['layers'],
+    model = PadimModel(backbone=cfg['backbone'], layers=cfg[method]['layers'],
                       n_features=cfg[method]['n_features'])
+    if cfg[method].get('covariance') == 'oas':
+        from src.oas import OASGaussian
+        model.gaussian = OASGaussian(cfg[method]['oas_epsilon'])
+    return model
 
 
 def sync(device):
@@ -46,7 +50,7 @@ def run(cfg, method, fraction, seed, smoke=False):
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True
     device = torch.device(cfg['device'])
-    root = Path('results/smoke' if smoke else 'results/runs') / f'{method}_f{fraction:g}_s{seed}'
+    root = Path('results/smoke' if smoke else cfg.get('results_root', 'results/runs')) / f'{method}_f{fraction:g}_s{seed}'
     root.mkdir(parents=True, exist_ok=True)
     fingerprint = hashlib.sha256(json.dumps(cfg, sort_keys=True).encode()).hexdigest()
     if (root / 'metrics.json').exists():
@@ -105,8 +109,11 @@ def run(cfg, method, fraction, seed, smoke=False):
                 sync(device)
                 times.append(time.perf_counter() - start)
                 scores.append(float(out.pred_score.item()))
-                maps.append(out.anomaly_map.squeeze().cpu().numpy())
-                masks.append(mask.squeeze().numpy())
+                eval_size = cfg.get('eval_size', cfg['image_size'])
+                amap = torch.nn.functional.interpolate(out.anomaly_map, size=(eval_size, eval_size), mode='bilinear', align_corners=False)
+                maps.append(amap.squeeze().cpu().numpy())
+                # Load the original mask directly at the common evaluation size.
+                masks.append(Bottle(cfg['data_root'], 'test', eval_size)[len(masks)][1].numpy())
                 labels.append(int(label.item()))
         maps, masks = np.stack(maps), np.stack(masks)
         metrics = evaluate(np.array(labels), np.array(scores), masks, maps)
